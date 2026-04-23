@@ -1,0 +1,24 @@
+{
+  "name": "fractionalized-deposit-funding",
+  "version": "1.0.0",
+  "description": "Smart contracts for fractionalized deposit funding with co-signers",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "node": "hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "chai": "^4.3.10",
+    "ethers": "^6.8.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "keywords": ["solidity", "smart-contracts", "lease", "deposit", "fractional", "crowdfunding"],
+  "author": "LeaseFlow Protocol",
+  "license": "MIT"
+}
